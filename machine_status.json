@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01T16:36:53.495401-05:00",
+  "updated_at": "2026-12-01T16:58:52.571644-05:00",
   "washers": {
     "total": 33,
-    "available": 33,
-    "in_use": 0,
+    "available": 30,
+    "in_use": 3,
     "machines": [
       {
         "machine_id": "1",
@@ -140,20 +140,20 @@
       {
         "machine_id": "60",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": "2026-12-01T15:21:08-05:00"
+        "status": "in_use",
+        "started_at": "2026-12-01T16:40:50-05:00"
       },
       {
         "machine_id": "61",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": "2026-12-01T15:18:07-05:00"
+        "status": "in_use",
+        "started_at": "2026-12-01T16:41:02-05:00"
       },
       {
         "machine_id": "62",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": "2026-12-01T15:08:20-05:00"
+        "status": "in_use",
+        "started_at": "2026-12-01T16:41:47-05:00"
       },
       {
         "machine_id": "63",
@@ -207,8 +207,8 @@
   },
   "dryers": {
     "total": 37,
-    "available": 33,
-    "in_use": 4,
+    "available": 37,
+    "in_use": 0,
     "machines": [
       {
         "machine_id": "21",
@@ -219,13 +219,13 @@
       {
         "machine_id": "22",
         "machine_type": "dryer",
-        "status": "in_use",
+        "status": "available",
         "started_at": "2026-12-01T16:24:52-05:00"
       },
       {
         "machine_id": "23",
         "machine_type": "dryer",
-        "status": "in_use",
+        "status": "available",
         "started_at": "2026-12-01T16:25:15-05:00"
       },
       {
@@ -363,13 +363,13 @@
       {
         "machine_id": "46",
         "machine_type": "dryer",
-        "status": "in_use",
+        "status": "available",
         "started_at": "2026-12-01T16:27:15-05:00"
       },
       {
         "machine_id": "47",
         "machine_type": "dryer",
-        "status": "in_use",
+        "status": "available",
         "started_at": "2026-12-01T16:26:42-05:00"
       },
       {
