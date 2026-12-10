@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-10T08:15:23.572502-05:00",
+  "updated_at": "2026-12-10T09:48:29.677903-05:00",
   "washers": {
     "total": 33,
-    "available": 32,
-    "in_use": 1,
+    "available": 25,
+    "in_use": 8,
     "machines": [
       {
         "machine_id": "1",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:38:26-05:00"
       },
       {
         "machine_id": "2",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:41:34-05:00"
       },
       {
         "machine_id": "3",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:47:32-05:00"
       },
       {
         "machine_id": "4",
@@ -50,20 +50,20 @@
       {
         "machine_id": "8",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:26:54-05:00"
       },
       {
         "machine_id": "9",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:26:54-05:00"
       },
       {
         "machine_id": "10",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:29:10-05:00"
       },
       {
         "machine_id": "11",
@@ -104,8 +104,8 @@
       {
         "machine_id": "17",
         "machine_type": "washer",
-        "status": "in_use",
-        "started_at": "2026-12-10T08:11:02-05:00"
+        "status": "available",
+        "started_at": "2026-12-10T08:17:38-05:00"
       },
       {
         "machine_id": "18",
@@ -159,19 +159,19 @@
         "machine_id": "63",
         "machine_type": "washer",
         "status": "available",
-        "started_at": ""
+        "started_at": "2026-12-10T09:09:35-05:00"
       },
       {
         "machine_id": "64",
         "machine_type": "washer",
         "status": "available",
-        "started_at": ""
+        "started_at": "2026-12-10T09:11:43-05:00"
       },
       {
         "machine_id": "65",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:17:20-05:00"
       },
       {
         "machine_id": "66",
@@ -200,8 +200,8 @@
       {
         "machine_id": "70",
         "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
+        "status": "in_use",
+        "started_at": "2026-12-10T09:19:27-05:00"
       }
     ]
   },
@@ -292,13 +292,13 @@
         "machine_id": "34",
         "machine_type": "dryer",
         "status": "available",
-        "started_at": ""
+        "started_at": "2026-12-10T08:48:10-05:00"
       },
       {
         "machine_id": "35",
         "machine_type": "dryer",
         "status": "available",
-        "started_at": ""
+        "started_at": "2026-12-10T08:45:13-05:00"
       },
       {
         "machine_id": "36",
