@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T11:44:17.272698-05:00",
+  "updated_at": "2027-01-01T13:49:33.236067-05:00",
   "washers": {
-    "total": 33,
-    "available": 33,
+    "total": 30,
+    "available": 30,
     "in_use": 0,
     "machines": [
       {
@@ -78,12 +78,6 @@
         "started_at": ""
       },
       {
-        "machine_id": "13",
-        "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
-      },
-      {
         "machine_id": "14",
         "machine_type": "washer",
         "status": "available",
@@ -91,12 +85,6 @@
       },
       {
         "machine_id": "15",
-        "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
-      },
-      {
-        "machine_id": "16",
         "machine_type": "washer",
         "status": "available",
         "started_at": ""
@@ -121,12 +109,6 @@
       },
       {
         "machine_id": "20",
-        "machine_type": "washer",
-        "status": "available",
-        "started_at": ""
-      },
-      {
-        "machine_id": "58",
         "machine_type": "washer",
         "status": "available",
         "started_at": ""
