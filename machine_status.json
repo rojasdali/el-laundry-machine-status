@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T14:23:18.258861-05:00",
+  "updated_at": "2027-01-01T19:17:50.559324-05:00",
   "washers": {
     "total": 30,
-    "available": 30,
+    "available": 29,
     "in_use": 0,
     "machines": [
       {
@@ -164,7 +164,7 @@
       {
         "machine_id": "67",
         "machine_type": "washer",
-        "status": "available",
+        "status": "offline",
         "started_at": ""
       },
       {
